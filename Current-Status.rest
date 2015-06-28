@@ -1,0 +1,13 @@
+Current Status
+==============
+
+I originally started this project a couple of months ago with the intention of creating a (mostly) comprehensive Python implementation of the Trimble Standard Interface Protocol (TSIP). As with many good intentions the project never really took off. 
+
+In the meantime I did actually implement a small subset of TSIP in Python, but only those commands that I needed immediately for a project at work. It was also done in a rather ad-hoc fashion.
+
+Recently I started work on the Python-TSIP project again. At this stage I am still going through early proto-typing. In fact I still find myself discarding ideas and code that I just wrote the day before - just to continue on code and ideas that I discarded two days ago. 
+
+I am now also the proud owner of a little Trimble Copernicus II module (https://www.sparkfun.com/products/11858) which should help. Previously I only had access to Trimble Thunderbolt receivers at work. 
+
+Why am I writing all this? Because it explains the current state of the the source code: at this stage mostly useless to the general public. 
+
