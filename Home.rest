@@ -1,5 +1,7 @@
 Welcome to the python-TSIP wiki!
 
-The project is currently undergoing a major rewrite. None of the code is really useful at this stage.
+See `Current Status`_ for important information.
 
-28-June-2015
+.. _Current Status: https://github.com/mjuenema/python-TSIP/wiki/Current-Status
+
+
