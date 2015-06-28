@@ -1,6 +1,3 @@
-Current Status
-==============
-
 I originally started this project a couple of months ago with the intention of creating a (mostly) comprehensive Python implementation of the Trimble Standard Interface Protocol (TSIP). As with many good intentions the project never really took off. 
 
 In the meantime I did actually implement a small subset of TSIP in Python, but only those commands that I needed immediately for a project at work. It was also done in a rather ad-hoc fashion.
