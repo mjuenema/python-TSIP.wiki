@@ -1,0 +1,5 @@
+Welcome to the python-TSIP wiki!
+
+The project is currently undergoing a major rewrite. None of the code is really useful at this stage.
+
+28-June-2015
