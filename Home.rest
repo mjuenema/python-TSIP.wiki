@@ -1,7 +1,9 @@
 Welcome to the python-TSIP wiki!
 
-See `Current Status`_ for important information.
+* See `Current Status`_ for important information.
+* `Product Pages`_ has links to the Trimble GPS receivers known to work with `python-TSIP`.
 
 .. _Current Status: https://github.com/mjuenema/python-TSIP/wiki/Current-Status
+.. _Product Pages: https://github.com/mjuenema/python-TSIP/wiki/Product-Pages
 
 
