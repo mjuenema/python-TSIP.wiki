@@ -1,0 +1,4 @@
+Links to Trimble GPS receivers known to work with `python-TSIP`. Others models may work fine, too, but are untested.
+
+* Thunderbolt E GPS Disciplined Clock (http://www.trimble.com/timing/thunderbolt-e.aspx)
+* Copernicus II (http://www.trimble.com/embeddedsystems/copernicus2.aspx)
